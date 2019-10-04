@@ -1,2 +1,9 @@
-![](https://drive.google.com/open?id=1pUG2D50vTq-RALIKtJYvFKulcxFDBkUk)
+以下のTwitterのつぶやきより触発され作りました。
 https://twitter.com/WrongAccept/status/1179366992991666181?s=20
+
+（文字通り）汚いプロジェクトですが、ライセンスフリーです。
+
+作製はEclipse　java1.8です。
+
+標準入力でとぐろを巻く回数を指定してあげると任意の回数のとぐろを巻きます。
+無限ループになっていますので、ゾンビ防止に終了時「0」を入力してください。
